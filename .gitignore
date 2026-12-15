@@ -1,0 +1,18 @@
+# فایل‌های ساخت
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+# کلید امضا — هرگز آپلود نشود
+*.jks
+*.keystore
+keystore.properties
+
+# فایل‌های بزرگ باینری
+gradlew
+gradlew.bat
+gradle/wrapper/
+release/
+store/icon-512.png

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">کارهای من</string>
+    <string name="hint_new_task">کار جدید را بنویسید…</string>
+    <string name="add">افزودن</string>
+    <string name="empty">هنوز کاری اضافه نکرده‌اید.\nاولین کار امروزتان را بنویسید!</string>
+    <string name="help">روی هر کار بزنید تا انجام‌شده علامت بخورد. برای حذف، انگشتتان را نگه دارید.</string>
+    <string name="delete_title">حذف کار</string>
+    <string name="delete_msg">این کار حذف شود؟</string>
+    <string name="yes">بله، حذف کن</string>
+    <string name="no">نه</string>
+    <string name="clear_done">پاک کردن انجام‌شده‌ها</string>
+    <string name="toast_empty">اول متن کار را بنویسید</string>
+</resources>
